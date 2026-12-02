@@ -1,8 +1,8 @@
 {
-  "generated_utc": "2026-12-02 13:11:19",
-  "generated_sast": "2026-12-02 15:11:19",
+  "generated_utc": "2026-12-02 15:36:38",
+  "generated_sast": "2026-12-02 17:36:38",
   "tickers_requested": 131,
-  "tickers_loaded": 108,
+  "tickers_loaded": 109,
   "scores_as_of": "2026-12-02",
   "track_snapshot_written": null,
   "min_adv_rand": 5000000,
@@ -42,11 +42,7 @@
     },
     {
       "ticker": "THA.JO",
-      "reason": "illiquid (ADV R1.4m)"
-    },
-    {
-      "ticker": "ISO.JO",
-      "reason": "illiquid (ADV R4.9m)"
+      "reason": "illiquid (ADV R1.5m)"
     },
     {
       "ticker": "TSG.JO",
@@ -58,7 +54,7 @@
     },
     {
       "ticker": "CAA.JO",
-      "reason": "illiquid (ADV R1.8m)"
+      "reason": "illiquid (ADV R2.0m)"
     },
     {
       "ticker": "MKR.JO",
@@ -70,7 +66,7 @@
     },
     {
       "ticker": "SEA.JO",
-      "reason": "illiquid (ADV R4.6m)"
+      "reason": "illiquid (ADV R4.8m)"
     },
     {
       "ticker": "PWR.JO",
@@ -78,7 +74,7 @@
     },
     {
       "ticker": "RCL.JO",
-      "reason": "illiquid (ADV R1.1m)"
+      "reason": "illiquid (ADV R1.2m)"
     },
     {
       "ticker": "LSK.JO",
@@ -98,7 +94,7 @@
     },
     {
       "ticker": "FBR.JO",
-      "reason": "illiquid (ADV R4.5m)"
+      "reason": "illiquid (ADV R4.6m)"
     }
   ]
 }
