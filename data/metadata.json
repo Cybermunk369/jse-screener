@@ -1,10 +1,10 @@
 {
-  "generated_utc": "2026-12-01 08:57:59",
-  "generated_sast": "2026-12-01 10:57:59",
+  "generated_utc": "2026-12-02 13:11:19",
+  "generated_sast": "2026-12-02 15:11:19",
   "tickers_requested": 131,
-  "tickers_loaded": 107,
-  "scores_as_of": "2026-12-01",
-  "track_snapshot_written": "2026-12.csv",
+  "tickers_loaded": 108,
+  "scores_as_of": "2026-12-02",
+  "track_snapshot_written": null,
   "min_adv_rand": 5000000,
   "failures": [],
   "excluded": [
@@ -25,12 +25,8 @@
       "reason": "illiquid (ADV R0.2m)"
     },
     {
-      "ticker": "HCI.JO",
-      "reason": "illiquid (ADV R4.0m)"
-    },
-    {
       "ticker": "ITE.JO",
-      "reason": "illiquid (ADV R1.4m)"
+      "reason": "illiquid (ADV R1.2m)"
     },
     {
       "ticker": "AFH.JO",
@@ -42,19 +38,19 @@
     },
     {
       "ticker": "BAT.JO",
-      "reason": "illiquid (ADV R3.9m)"
+      "reason": "illiquid (ADV R3.7m)"
     },
     {
       "ticker": "THA.JO",
-      "reason": "illiquid (ADV R1.5m)"
+      "reason": "illiquid (ADV R1.4m)"
     },
     {
       "ticker": "ISO.JO",
-      "reason": "illiquid (ADV R4.3m)"
+      "reason": "illiquid (ADV R4.9m)"
     },
     {
       "ticker": "TSG.JO",
-      "reason": "illiquid (ADV R4.4m)"
+      "reason": "illiquid (ADV R4.2m)"
     },
     {
       "ticker": "ACS.JO",
@@ -66,7 +62,7 @@
     },
     {
       "ticker": "MKR.JO",
-      "reason": "illiquid (ADV R0.4m)"
+      "reason": "illiquid (ADV R0.5m)"
     },
     {
       "ticker": "EMI.JO",
@@ -74,7 +70,7 @@
     },
     {
       "ticker": "SEA.JO",
-      "reason": "illiquid (ADV R3.2m)"
+      "reason": "illiquid (ADV R4.6m)"
     },
     {
       "ticker": "PWR.JO",
@@ -90,19 +86,19 @@
     },
     {
       "ticker": "RBO.JO",
-      "reason": "illiquid (ADV R0.2m)"
+      "reason": "illiquid (ADV R0.3m)"
     },
     {
       "ticker": "SBP.JO",
-      "reason": "illiquid (ADV R1.3m)"
+      "reason": "illiquid (ADV R1.4m)"
     },
     {
       "ticker": "WVR.JO",
-      "reason": "stale price (5d unchanged)"
+      "reason": "illiquid (ADV R0.2m)"
     },
     {
       "ticker": "FBR.JO",
-      "reason": "illiquid (ADV R4.9m)"
+      "reason": "illiquid (ADV R4.5m)"
     }
   ]
 }
