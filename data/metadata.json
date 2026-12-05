@@ -1,6 +1,6 @@
 {
-  "generated_utc": "2026-12-04 22:40:28",
-  "generated_sast": "2026-12-05 00:40:28",
+  "generated_utc": "2026-12-05 01:47:41",
+  "generated_sast": "2026-12-05 03:47:41",
   "tickers_requested": 131,
   "tickers_loaded": 109,
   "scores_as_of": "2026-12-03",
