@@ -1,52 +1,52 @@
 {
-  "generated_utc": "2026-12-05 01:47:41",
-  "generated_sast": "2026-12-05 03:47:41",
+  "generated_utc": "2026-12-08 04:31:46",
+  "generated_sast": "2026-12-08 06:31:46",
   "tickers_requested": 131,
   "tickers_loaded": 109,
-  "scores_as_of": "2026-12-03",
+  "scores_as_of": "2026-12-04",
   "track_snapshot_written": null,
   "min_adv_rand": 5000000,
   "failures": [],
   "excluded": [
     {
       "ticker": "CNP.JO",
-      "reason": "illiquid (ADV R0.3m)"
+      "reason": "illiquid (ADV R0.1m)"
     },
     {
       "ticker": "PHP.JO",
-      "reason": "illiquid (ADV R0.6m)"
+      "reason": "illiquid (ADV R0.5m)"
     },
     {
       "ticker": "KRO.JO",
-      "reason": "illiquid (ADV R1.8m)"
+      "reason": "illiquid (ADV R1.7m)"
     },
     {
       "ticker": "APH.JO",
       "reason": "illiquid (ADV R0.2m)"
     },
     {
+      "ticker": "SSU.JO",
+      "reason": "illiquid (ADV R4.6m)"
+    },
+    {
       "ticker": "ITE.JO",
-      "reason": "illiquid (ADV R1.2m)"
+      "reason": "illiquid (ADV R1.4m)"
     },
     {
       "ticker": "AFH.JO",
-      "reason": "illiquid (ADV R0.6m)"
+      "reason": "illiquid (ADV R0.4m)"
     },
     {
       "ticker": "CCD.JO",
       "reason": "illiquid (ADV R0.5m)"
     },
     {
-      "ticker": "OCE.JO",
-      "reason": "illiquid (ADV R4.2m)"
-    },
-    {
       "ticker": "BAT.JO",
-      "reason": "illiquid (ADV R3.6m)"
+      "reason": "illiquid (ADV R3.4m)"
     },
     {
       "ticker": "THA.JO",
-      "reason": "illiquid (ADV R1.6m)"
+      "reason": "illiquid (ADV R1.4m)"
     },
     {
       "ticker": "TSG.JO",
@@ -70,7 +70,7 @@
     },
     {
       "ticker": "SEA.JO",
-      "reason": "illiquid (ADV R4.8m)"
+      "reason": "illiquid (ADV R4.5m)"
     },
     {
       "ticker": "PWR.JO",
@@ -78,7 +78,7 @@
     },
     {
       "ticker": "RCL.JO",
-      "reason": "illiquid (ADV R1.2m)"
+      "reason": "illiquid (ADV R0.4m)"
     },
     {
       "ticker": "LSK.JO",
@@ -86,7 +86,7 @@
     },
     {
       "ticker": "RBO.JO",
-      "reason": "illiquid (ADV R0.3m)"
+      "reason": "illiquid (ADV R0.2m)"
     },
     {
       "ticker": "SBP.JO",
