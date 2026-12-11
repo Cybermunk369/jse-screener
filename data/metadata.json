@@ -1,6 +1,6 @@
 {
-  "generated_utc": "2026-12-11 07:43:44",
-  "generated_sast": "2026-12-11 09:43:44",
+  "generated_utc": "2026-12-11 09:43:36",
+  "generated_sast": "2026-12-11 11:43:36",
   "tickers_requested": 131,
   "tickers_loaded": 108,
   "scores_as_of": "2026-12-11",
@@ -10,15 +10,15 @@
   "excluded": [
     {
       "ticker": "CNP.JO",
-      "reason": "illiquid (ADV R0.2m)"
+      "reason": "illiquid (ADV R0.5m)"
     },
     {
       "ticker": "PHP.JO",
-      "reason": "illiquid (ADV R0.6m)"
+      "reason": "illiquid (ADV R0.5m)"
     },
     {
       "ticker": "KRO.JO",
-      "reason": "illiquid (ADV R1.6m)"
+      "reason": "illiquid (ADV R1.4m)"
     },
     {
       "ticker": "APH.JO",
@@ -26,7 +26,7 @@
     },
     {
       "ticker": "SSU.JO",
-      "reason": "illiquid (ADV R4.0m)"
+      "reason": "illiquid (ADV R4.3m)"
     },
     {
       "ticker": "ITE.JO",
@@ -34,7 +34,7 @@
     },
     {
       "ticker": "AFH.JO",
-      "reason": "illiquid (ADV R0.4m)"
+      "reason": "illiquid (ADV R0.9m)"
     },
     {
       "ticker": "CCD.JO",
@@ -42,11 +42,11 @@
     },
     {
       "ticker": "OCE.JO",
-      "reason": "illiquid (ADV R4.6m)"
+      "reason": "illiquid (ADV R4.5m)"
     },
     {
       "ticker": "BAT.JO",
-      "reason": "illiquid (ADV R1.8m)"
+      "reason": "illiquid (ADV R1.9m)"
     },
     {
       "ticker": "THA.JO",
@@ -62,7 +62,7 @@
     },
     {
       "ticker": "CAA.JO",
-      "reason": "illiquid (ADV R2.2m)"
+      "reason": "illiquid (ADV R2.1m)"
     },
     {
       "ticker": "MKR.JO",
@@ -74,7 +74,7 @@
     },
     {
       "ticker": "SEA.JO",
-      "reason": "illiquid (ADV R4.5m)"
+      "reason": "illiquid (ADV R4.1m)"
     },
     {
       "ticker": "PWR.JO",
@@ -82,11 +82,11 @@
     },
     {
       "ticker": "RCL.JO",
-      "reason": "illiquid (ADV R0.5m)"
+      "reason": "illiquid (ADV R0.6m)"
     },
     {
       "ticker": "LSK.JO",
-      "reason": "illiquid (ADV R0.4m)"
+      "reason": "illiquid (ADV R0.5m)"
     },
     {
       "ticker": "RBO.JO",
