@@ -1,109 +1,109 @@
 Ticker,Name,Price (R),Market Cap (R bn),Sector,FX Exposure,P/E,6mo Momentum %,Sharpe Ratio,ADV (R m),Valuation Score,Momentum Score,Sharpe Score,Combined Score,Quality Score
-BHG,BHP Group,640.65,3256.39,Basic Materials,Rand Hedge,19.591743,-9.0,-0.77,358.4,18.0,31.0,34.0,26.0,51.0
-ANH,AB InBev,1360.34,2678.68,Consumer Defensive,Rand Hedge,16.67492,0.4,-0.15,494.6,22.0,56.0,57.0,43.0,40.0
-CFR,Richemont,3465.6,2037.57,Consumer Cyclical,Rand Hedge,25.277899,-3.8,-0.44,652.8,8.0,47.0,45.0,31.0,51.0
-BTI,British American Tobacco,1028.93,2207.95,Consumer Defensive,Rand Hedge,15.540402,1.7,-0.03,519.1,26.0,60.0,60.0,46.0,48.0
-GLN,Glencore,106.14,1240.18,Basic Materials,Rand Hedge,13.929134,-15.8,-1.16,458.0,32.0,19.0,20.0,24.0,12.0
-PRX,Prosus,608.4,1266.12,Consumer Cyclical,Rand Hedge,7.9239388,-18.9,-1.25,713.2,70.0,14.0,18.0,37.0,81.0
-AGL,Anglo American,773.0,828.26,Basic Materials,Rand Hedge,,-7.5,-0.46,565.7,,36.0,44.0,39.0,14.0
-ANG,AngloGold Ashanti,1360.0,688.0,Basic Materials,Rand Hedge,10.664994,4.8,0.28,1407.2,48.0,71.0,75.0,63.0,80.0
-GFI,Gold Fields,672.5,585.46,Basic Materials,Rand Hedge,8.141646,18.9,0.76,1768.8,67.0,90.0,84.0,80.0,75.0
-NPN,Naspers,668.28,486.53,Consumer Cyclical,Rand Hedge,7.4278097,-22.3,-1.26,1509.4,74.0,9.0,17.0,37.0,71.0
-CPI,Capitec,4525.82,524.33,Financial Services,Domestic,28.56308,2.9,0.02,1091.9,5.0,65.0,62.0,40.0,85.0
-FSR,FirstRand,85.56,475.84,Financial Services,Domestic,12.436046,-6.9,-0.85,1070.4,40.0,37.0,30.0,37.0,74.0
-SBK,Standard Bank,281.7,457.17,Financial Services,Mixed,8.962774,-9.8,-1.04,902.6,59.0,29.0,23.0,40.0,75.0
-MTN,MTN Group,236.93,431.97,Communication Services,Mixed,24.275614,5.8,0.27,983.4,9.0,75.0,73.0,48.0,27.0
-VAL,Valterra Platinum,1165.8,307.73,Basic Materials,Rand Hedge,8.444156,2.7,0.21,1020.2,63.0,63.0,69.0,64.0,81.0
-VOD,Vodacom,188.21,363.58,Communication Services,Mixed,8.161753,24.6,1.68,411.1,66.0,94.0,98.0,84.0,41.0
-S32,South32,50.08,223.4,Basic Materials,Rand Hedge,12.457712,-3.0,-0.21,90.4,39.0,50.0,53.0,46.0,70.0
-HAR,Harmony Gold,251.31,157.58,Basic Materials,Rand Hedge,5.425518,4.7,0.28,536.3,93.0,70.0,75.0,80.0,80.0
-IMP,Impala Platinum,182.19,163.53,Basic Materials,Rand Hedge,5.1743827,0.1,0.18,571.4,94.0,55.0,67.0,73.0,81.0
-ABG,Absa Group,215.86,178.75,Financial Services,Domestic,7.720315,-8.1,-0.85,684.9,72.0,33.0,30.0,48.0,66.0
-DSY,Discovery,288.73,194.53,Financial Services,Domestic,14.991174,3.7,0.1,438.4,27.0,67.0,63.0,50.0,63.0
-SHP,Shoprite,352.8,190.79,Consumer Cyclical,Domestic,23.741589,20.2,1.54,575.4,10.0,91.0,95.0,59.0,13.0
-SLM,Sanlam,79.86,166.89,Financial Services,Domestic,9.085324,-7.6,-0.8,469.8,57.0,35.0,32.0,43.0,60.0
-SOL,Sasol,184.93,118.55,Basic Materials,Mixed,9.377789,-19.0,-0.65,700.2,55.0,13.0,40.0,35.0,31.0
-BID,Bid Corporation,485.68,162.34,Consumer Defensive,Rand Hedge,18.279263,13.1,1.12,525.4,20.0,85.0,89.0,60.0,36.0
-NED,Nedbank,259.18,129.73,Financial Services,Domestic,13.648235,0.6,-0.18,496.0,33.0,57.0,56.0,47.0,51.0
-OUT,OUTsurance Group,93.25,155.5,Financial Services,Mixed,25.75967,29.6,1.94,206.2,7.0,97.0,99.0,61.0,71.0
-SSW,Sibanye-Stillwater,35.16,99.52,Basic Materials,Rand Hedge,6.962376,-8.2,-0.21,630.8,81.0,32.0,53.0,56.0,41.0
-REM,Remgro,206.0,114.69,Financial Services,Mixed,81.74603,10.0,0.67,209.7,1.0,81.0,82.0,49.0,55.0
-NPH,Northam Platinum,254.44,100.18,Basic Materials,Rand Hedge,7.355883,2.6,0.19,436.5,75.0,62.0,69.0,69.0,70.0
-NRP,NEPI Rockcastle,146.02,103.28,Real Estate,Rand Hedge,10.17561,2.8,-0.13,260.1,52.0,64.0,58.0,58.0,62.0
-INP,Investec,123.74,77.54,Financial Services,Mixed,7.131988,-10.5,-1.2,132.4,79.0,25.0,19.0,45.0,81.0
-RNI,Reinet Investments,446.8,78.5,Financial Services,Rand Hedge,40.07175,-3.8,-0.74,214.4,2.0,47.0,36.0,27.0,100.0
-MNP,Mondi,165.35,72.89,Basic Materials,Rand Hedge,,6.2,0.29,78.6,,76.0,76.0,76.0,23.0
-BVT,Bidvest Group,245.59,83.47,Industrials,Domestic,13.583518,5.7,0.25,210.6,34.0,73.0,72.0,57.0,21.0
-KIO,Kumba Iron Ore,211.0,67.56,Basic Materials,Rand Hedge,5.8255105,-26.3,-1.97,93.8,90.0,6.0,5.0,39.0,79.0
-APN,Aspen Pharmacare,185.86,77.68,Healthcare,Mixed,,28.7,1.48,241.1,,95.0,94.0,95.0,57.0
-PPH,Pepkor,18.25,67.3,Consumer Cyclical,Domestic,11.265432,-13.6,-1.12,652.3,45.0,21.0,21.0,31.0,39.0
-PAN,Pan African Resources,22.45,47.82,Basic Materials,Rand Hedge,7.5335574,-3.1,-0.04,168.5,73.0,49.0,59.0,61.0,83.0
-OMU,Old Mutual,14.98,60.52,Financial Services,Domestic,7.9259257,12.9,0.79,256.9,69.0,84.0,85.0,78.0,50.0
-SHC,Shaftesbury Capital,34.0,62.21,Real Estate,Rand Hedge,7.20339,16.5,1.13,5.7,77.0,88.0,90.0,84.0,73.0
-GRT,Growthpoint Properties,15.38,52.08,Real Estate,Domestic,6.927928,-8.0,-1.22,147.5,82.0,34.0,19.0,50.0,60.0
-QLT,Quilter,42.63,56.87,Financial Services,Rand Hedge,21.0,3.0,-0.0,86.0,16.0,66.0,61.0,45.0,42.0
-MTM,Momentum Group,36.5,47.02,Financial Services,Domestic,7.3146296,-5.7,-0.66,86.2,76.0,40.0,39.0,54.0,52.0
-CLS,Clicks Group,211.8,49.53,Healthcare,Domestic,14.915493,-9.7,-0.58,652.0,28.0,30.0,42.0,32.0,33.0
-SNT,Santam,493.56,53.91,Financial Services,Domestic,12.940744,28.9,1.49,64.4,37.0,96.0,94.0,72.0,36.0
-HMN,Hammerson,75.2,43.87,Real Estate,Rand Hedge,8.218579,0.8,-0.22,56.3,65.0,58.0,52.0,60.0,56.0
-RDF,Redefine Properties,5.79,40.4,Real Estate,Domestic,5.514286,-1.0,-0.32,95.1,92.0,53.0,49.0,68.0,57.0
-MRP,Mr Price Group,160.24,41.21,Consumer Cyclical,Domestic,11.372605,-3.2,-0.34,244.9,44.0,48.0,48.0,46.0,20.0
-EXX,Exxaro Resources,190.25,44.55,Energy,Rand Hedge,6.748847,-10.4,-0.87,138.5,83.0,26.0,26.0,49.0,65.0
-NY1,Ninety One,32.37,30.94,Financial Services,Mixed,8.991667,-29.2,-3.01,49.6,58.0,5.0,1.0,25.0,73.0
-TBS,Tiger Brands,302.66,44.25,Consumer Defensive,Domestic,14.2160635,4.7,0.18,130.9,30.0,70.0,67.0,53.0,64.0
-KST,PSG Financial Services,32.0,39.6,Financial Services,Domestic,23.188406,10.2,0.57,31.9,12.0,81.0,81.0,53.0,73.0
-BOX,Boxer Retail,83.97,37.92,Consumer Cyclical,Domestic,23.720339,6.2,0.29,57.1,11.0,76.0,76.0,50.0,14.0
-VKE,Vukile Property Fund,25.04,44.84,Real Estate,Mixed,4.742424,7.7,0.47,217.4,96.0,78.0,80.0,86.0,34.0
-DRD,DRDGOLD,39.74,34.52,Basic Materials,Rand Hedge,8.12679,8.5,0.41,50.5,68.0,79.0,78.0,74.0,91.0
-FFB,Fortress Real Estate,24.72,32.3,Real Estate,Mixed,17.048275,4.4,0.13,49.8,21.0,69.0,64.0,49.0,59.0
-WHL,Woolworths Holdings,34.47,30.84,Consumer Defensive,Mixed,13.308881,-32.1,-2.62,139.9,35.0,3.0,3.0,16.0,12.0
-SRE,Sirius Real Estate,21.58,34.17,Real Estate,Rand Hedge,10.276191,0.4,-0.26,24.5,49.0,56.0,50.0,52.0,60.0
-ARI,African Rainbow Minerals,143.97,27.76,Basic Materials,Rand Hedge,6.9854436,-17.8,-0.84,58.9,80.0,18.0,31.0,45.0,86.0
-PMR,Premier Group,203.5,33.51,Consumer Defensive,Domestic,15.985861,16.1,0.94,60.9,23.0,86.0,87.0,61.0,54.0
-ADH,ADvTECH,57.73,31.39,Consumer Defensive,Domestic,23.184738,36.1,2.4,30.6,13.0,99.0,100.0,65.0,57.0
-AVI,AVI Limited,83.66,28.06,Consumer Defensive,Domestic,10.99343,-12.6,-1.37,72.8,47.0,22.0,13.0,30.0,57.0
-TKG,Telkom,70.55,34.85,Communication Services,Domestic,9.431819,17.9,0.93,99.0,54.0,89.0,86.0,74.0,48.0
-HYP,Hyprop Investments,54.85,22.97,Real Estate,Domestic,6.0944443,-4.1,-0.86,46.5,85.0,44.0,28.0,57.0,69.0
-RES,Resilient REIT,73.46,24.51,Real Estate,Domestic,5.0143347,-9.9,-1.7,36.4,95.0,28.0,8.0,51.0,42.0
-DCP,Dis-Chem,22.9,19.6,Healthcare,Domestic,22.019232,-32.0,-2.63,29.4,15.0,4.0,2.0,8.0,15.0
-BYI,Bytes Technology,97.3,22.4,Technology,Rand Hedge,20.270834,22.0,1.17,21.9,17.0,92.0,91.0,62.0,79.0
-NTC,Netcare,18.38,20.96,Healthcare,Domestic,11.559748,10.6,0.74,80.4,43.0,82.0,83.0,67.0,21.0
-DTC,Datatec,64.54,21.79,Technology,Rand Hedge,9.838415,-16.5,-0.24,83.2,53.0,19.0,51.0,39.0,8.0
-GND,Grindrod,28.0,18.69,Industrials,Mixed,15.555556,8.5,0.42,32.6,25.0,79.0,79.0,57.0,62.0
-OMN,Omnia,122.53,19.4,Industrials,Mixed,12.790188,11.0,0.58,51.3,38.0,83.0,81.0,65.0,55.0
-OPA,Optasia,14.25,17.6,Financial Services,Rand Hedge,19.0,-9.2,-0.49,19.2,19.0,31.0,43.0,29.0,44.0
-MTH,Motus,104.45,17.07,Consumer Cyclical,Mixed,6.0097814,-2.4,-0.4,33.8,89.0,51.0,46.0,65.0,15.0
-LTE,Lighthouse Properties,8.59,18.1,Real Estate,Rand Hedge,8.59,16.2,1.31,12.6,62.0,87.0,92.0,78.0,60.0
-LHC,Life Healthcare,12.63,18.0,Healthcare,Domestic,13.020618,23.9,1.67,42.6,36.0,93.0,97.0,71.0,39.0
-EQU,Equites Property Fund,17.29,15.11,Real Estate,Domestic,7.8590913,1.7,-0.2,15.8,71.0,60.0,55.0,63.0,70.0
-TFG,The Foschini Group,45.14,14.23,Consumer Cyclical,Mixed,11.0366745,-22.7,-1.36,69.9,46.0,8.0,14.0,24.0,15.0
-TRU,Truworths International,43.2,15.57,Consumer Cyclical,Mixed,6.058906,-19.4,-1.65,66.0,88.0,12.0,10.0,42.0,43.0
-FTB,Fairvest,7.14,16.38,Real Estate,Domestic,3.4660194,-4.0,-0.74,87.0,100.0,45.0,36.0,65.0,77.0
-CML,Coronation Fund Managers,36.58,12.79,Financial Services,Domestic,8.389909,-5.2,-0.7,23.9,64.0,42.0,38.0,50.0,81.0
-TGA,Thungela Resources,129.49,16.46,Energy,Rand Hedge,,1.8,0.18,81.8,,61.0,67.0,63.0,49.0
-PIK,Pick n Pay Stores,26.14,19.2,Consumer Cyclical,Domestic,,32.0,1.64,40.8,,98.0,96.0,97.0,8.0
-MSP,MAS,19.31,12.96,Real Estate,Rand Hedge,22.195402,-5.2,-0.7,14.9,14.0,42.0,38.0,30.0,71.0
-SDO,Stadio,15.74,13.28,Consumer Defensive,Domestic,38.390244,37.5,1.4,8.1,3.0,100.0,93.0,60.0,73.0
-JSE,JSE Ltd,145.0,12.05,Financial Services,Domestic,10.211267,-5.8,-1.09,13.9,51.0,39.0,22.0,40.0,85.0
-ATT,Attacq,17.79,12.45,Real Estate,Domestic,8.8069315,5.5,0.23,18.6,61.0,72.0,70.0,67.0,70.0
-HCI,Hosken Consolidated,150.5,12.23,Industrials,Domestic,4.700187,-13.6,-1.3,6.2,97.0,21.0,16.0,50.0,57.0
-WBC,We Buy Cars,26.48,11.08,Consumer Cyclical,Domestic,14.54945,-23.8,-1.7,32.6,29.0,7.0,8.0,16.0,31.0
-PPC,PPC,7.95,11.66,Basic Materials,Domestic,13.947369,-0.6,-0.17,11.1,31.0,54.0,56.0,45.0,63.0
-AFE,AECI,95.58,10.09,Basic Materials,Domestic,25.972826,-21.6,-1.95,16.4,6.0,10.0,6.0,8.0,34.0
-SUI,Sun International,46.0,11.03,Consumer Cyclical,Domestic,7.142857,-11.8,-1.33,12.4,78.0,24.0,15.0,44.0,27.0
-AEL,Altron,25.77,10.09,Technology,Domestic,11.767123,-5.2,-0.35,9.2,41.0,42.0,47.0,43.0,49.0
-SAC,SA Corporate Real Estate,3.4,9.32,Real Estate,Domestic,11.724138,-1.7,-0.48,7.7,42.0,52.0,44.0,46.0,50.0
-RLO,Reunert,45.57,7.16,Industrials,Domestic,15.768166,-20.7,-1.83,48.5,24.0,11.0,6.0,15.0,47.0
-SPP,SPAR Group,64.01,12.32,Consumer Defensive,Mixed,32.16583,24.9,0.99,92.2,4.0,94.0,88.0,57.0,5.0
-DIB,Dipula Properties,7.3,8.68,Real Estate,Domestic,6.083333,5.8,0.25,9.0,86.0,75.0,72.0,79.0,71.0
-SSS,Stor-Age Property REIT,15.33,7.86,Real Estate,Mixed,6.0592885,-10.1,-1.56,8.8,87.0,27.0,12.0,48.0,75.0
-BTN,Burstone Group,9.15,7.19,Real Estate,Mixed,9.15,-4.1,-0.9,10.0,56.0,44.0,25.0,45.0,55.0
-ISO,ASP Isotopes,47.59,7.42,Basic Materials,Rand Hedge,,-50.6,-0.87,7.5,,1.0,26.0,9.0,31.0
-SAP,Sappi,7.23,4.39,Basic Materials,Rand Hedge,,-34.2,-0.78,33.4,,2.0,33.0,12.0,7.0
-RBX,Raubex,35.5,6.4,Industrials,Domestic,5.7443366,-29.0,-2.57,25.6,91.0,6.0,4.0,40.0,44.0
-WBO,WBHO,137.98,7.36,Industrials,Domestic,6.118847,-18.8,-1.63,36.0,84.0,15.0,11.0,42.0,55.0
-ARL,Astral Foods,188.68,7.32,Consumer Defensive,Domestic,4.2153707,-18.2,-1.69,33.8,99.0,17.0,9.0,48.0,63.0
-KAP,KAP Limited,2.31,5.79,Industrials,Domestic,,-18.4,-0.85,6.2,,16.0,30.0,21.0,18.0
-BLU,Blu Label,8.89,8.03,Communication Services,Domestic,,3.9,0.16,10.0,,68.0,65.0,67.0,2.0
-SPG,Super Group,15.99,5.26,Industrials,Mixed,4.6891494,-12.0,-1.01,10.1,98.0,23.0,24.0,53.0,15.0
-FBR,Famous Brands,49.5,4.86,Consumer Defensive,Domestic,8.902878,-6.4,-0.65,9.1,60.0,38.0,40.0,47.0,25.0
+BHG,BHP Group,625.65,3180.15,Basic Materials,Rand Hedge,19.133028,-15.8,-1.32,344.5,18.0,22.0,23.0,21.0,50.0
+ANH,AB InBev,1354.54,2667.26,Consumer Defensive,Rand Hedge,16.603825,1.4,-0.08,433.1,22.0,73.0,70.0,52.0,40.0
+CFR,Richemont,3463.3,2036.21,Consumer Cyclical,Rand Hedge,25.262966,-6.1,-0.61,559.9,8.0,48.0,46.0,32.0,50.0
+BTI,British American Tobacco,1013.51,2174.26,Consumer Defensive,Rand Hedge,15.307507,1.0,-0.09,449.4,26.0,69.0,68.0,52.0,48.0
+GLN,Glencore,103.01,1202.85,Basic Materials,Rand Hedge,13.5183735,-17.9,-1.34,446.6,33.0,18.0,22.0,25.0,12.0
+PRX,Prosus,617.34,1284.73,Consumer Cyclical,Rand Hedge,8.040376,-17.3,-1.14,676.2,67.0,20.0,30.0,41.0,81.0
+AGL,Anglo American,746.33,799.68,Basic Materials,Rand Hedge,,-15.5,-0.97,540.0,,23.0,36.0,27.0,14.0
+ANG,AngloGold Ashanti,1330.35,673.0,Basic Materials,Rand Hedge,10.432481,-11.5,-0.38,1346.7,48.0,37.0,59.0,46.0,80.0
+GFI,Gold Fields,651.42,567.11,Basic Materials,Rand Hedge,7.8864408,1.1,0.14,1723.8,69.0,71.0,76.0,71.0,75.0
+NPN,Naspers,686.93,500.11,Consumer Cyclical,Rand Hedge,7.6351004,-20.4,-1.13,1442.0,72.0,17.0,31.0,42.0,71.0
+CPI,Capitec,4474.52,518.39,Financial Services,Domestic,28.239319,-2.1,-0.42,994.7,5.0,61.0,57.0,38.0,85.0
+FSR,FirstRand,85.31,474.45,Financial Services,Domestic,12.399709,-10.8,-1.24,976.3,40.0,40.0,27.0,37.0,74.0
+SBK,Standard Bank,276.6,448.89,Financial Services,Mixed,8.800509,-14.5,-1.49,837.4,58.0,27.0,19.0,38.0,75.0
+MTN,MTN Group,227.37,414.54,Communication Services,Mixed,23.416065,0.3,-0.02,946.7,12.0,66.0,73.0,46.0,27.0
+VAL,Valterra Platinum,1112.04,293.54,Basic Materials,Rand Hedge,8.054759,-15.2,-0.55,967.9,66.0,25.0,48.0,46.0,81.0
+VOD,Vodacom,190.73,368.45,Communication Services,Mixed,8.271032,26.7,1.83,394.3,63.0,95.0,99.0,83.0,41.0
+S32,South32,49.58,221.16,Basic Materials,Rand Hedge,12.457287,-3.8,-0.26,78.7,39.0,55.0,64.0,50.0,69.0
+HAR,Harmony Gold,249.83,156.65,Basic Materials,Rand Hedge,5.3935666,-12.6,-0.45,499.8,93.0,31.0,54.0,60.0,80.0
+IMP,Impala Platinum,172.66,154.97,Basic Materials,Rand Hedge,5.0221057,-21.1,-0.64,557.8,95.0,15.0,44.0,53.0,81.0
+ABG,Absa Group,215.77,178.68,Financial Services,Domestic,7.7170963,-11.6,-1.16,629.3,71.0,36.0,29.0,49.0,65.0
+DSY,Discovery,289.18,194.84,Financial Services,Domestic,15.014538,1.3,-0.08,441.1,27.0,72.0,70.0,54.0,63.0
+SHP,Shoprite,356.34,192.7,Consumer Cyclical,Domestic,23.979813,21.8,1.68,542.8,9.0,93.0,97.0,60.0,13.0
+SLM,Sanlam,79.41,165.95,Financial Services,Domestic,8.95265,-11.2,-1.12,450.8,56.0,38.0,31.0,44.0,59.0
+SOL,Sasol,181.06,116.07,Basic Materials,Mixed,9.666844,-3.4,-0.04,596.1,54.0,56.0,72.0,58.0,30.0
+BID,Bid Corporation,487.0,162.78,Consumer Defensive,Rand Hedge,18.328943,13.4,1.15,500.9,20.0,86.0,90.0,60.0,35.0
+NED,Nedbank,252.53,126.4,Financial Services,Domestic,13.298052,-5.7,-0.73,487.0,35.0,50.0,42.0,42.0,51.0
+OUT,OUTsurance Group,91.78,153.05,Financial Services,Mixed,25.353592,21.5,1.42,195.2,7.0,92.0,94.0,58.0,71.0
+SSW,Sibanye-Stillwater,33.75,95.53,Basic Materials,Rand Hedge,6.683168,-22.2,-0.88,699.4,82.0,11.0,39.0,45.0,40.0
+REM,Remgro,202.26,112.6,Financial Services,Mixed,80.58167,6.4,0.32,206.6,1.0,81.0,81.0,49.0,55.0
+NPH,Northam Platinum,245.53,96.67,Basic Materials,Rand Hedge,7.0982943,-12.8,-0.49,425.2,77.0,30.0,52.0,53.0,70.0
+NRP,NEPI Rockcastle,145.28,102.76,Real Estate,Rand Hedge,10.124042,1.1,-0.4,257.2,51.0,71.0,58.0,60.0,62.0
+INP,Investec,123.03,77.09,Financial Services,Mixed,7.091066,-12.1,-1.35,130.3,78.0,34.0,21.0,49.0,81.0
+RNI,Reinet Investments,445.42,78.26,Financial Services,Rand Hedge,39.947983,-4.1,-0.76,203.2,2.0,53.0,41.0,30.0,100.0
+MNP,Mondi,163.24,71.96,Basic Materials,Rand Hedge,,2.1,0.06,77.7,,74.0,74.0,74.0,22.0
+BVT,Bidvest Group,247.9,84.26,Industrials,Domestic,13.711283,2.4,-0.08,207.2,32.0,75.0,70.0,57.0,21.0
+KIO,Kumba Iron Ore,198.43,63.53,Basic Materials,Rand Hedge,5.4784646,-35.5,-2.88,87.8,92.0,3.0,2.0,38.0,79.0
+APN,Aspen Pharmacare,187.49,78.36,Healthcare,Mixed,,29.3,1.51,236.3,,96.0,95.0,96.0,56.0
+PPH,Pepkor,18.19,67.01,Consumer Cyclical,Domestic,11.440251,-20.8,-1.8,633.9,45.0,16.0,13.0,27.0,38.0
+PAN,Pan African Resources,21.34,45.45,Basic Materials,Rand Hedge,7.1610737,-16.3,-0.63,162.2,76.0,21.0,44.0,48.0,83.0
+OMU,Old Mutual,15.09,60.96,Financial Services,Domestic,7.984127,10.3,0.6,260.9,68.0,84.0,85.0,78.0,50.0
+SHC,Shaftesbury Capital,34.24,62.65,Real Estate,Rand Hedge,7.254238,15.3,1.03,5.2,74.0,88.0,89.0,83.0,73.0
+GRT,Growthpoint Properties,15.62,52.89,Real Estate,Domestic,7.036036,-9.7,-1.43,129.9,79.0,43.0,20.0,53.0,60.0
+QLT,Quilter,42.27,56.39,Financial Services,Rand Hedge,21.901556,0.3,-0.23,85.2,15.0,66.0,66.0,46.0,42.0
+MTM,Momentum Group,35.85,46.18,Financial Services,Domestic,7.1699996,-9.5,-0.99,84.8,75.0,44.0,35.0,55.0,52.0
+CLS,Clicks Group,212.89,49.78,Healthcare,Domestic,14.992253,-9.0,-0.54,637.2,28.0,44.0,49.0,39.0,32.0
+SNT,Santam,494.84,54.05,Financial Services,Domestic,12.974305,23.7,1.24,66.2,36.0,94.0,91.0,70.0,35.0
+HMN,Hammerson,76.3,44.51,Real Estate,Rand Hedge,8.3387985,0.9,-0.2,44.5,62.0,68.0,67.0,65.0,56.0
+RDF,Redefine Properties,5.8,40.47,Real Estate,Domestic,5.631068,-7.2,-0.94,85.1,91.0,47.0,37.0,63.0,57.0
+MRP,Mr Price Group,162.35,41.75,Consumer Cyclical,Domestic,11.522357,-5.7,-0.52,249.4,44.0,50.0,51.0,48.0,20.0
+EXX,Exxaro Resources,189.67,44.41,Energy,Rand Hedge,6.7282724,-10.9,-0.91,129.5,81.0,39.0,38.0,56.0,65.0
+NY1,Ninety One,31.9,30.49,Financial Services,Mixed,8.861112,-31.0,-3.21,45.7,57.0,5.0,1.0,25.0,73.0
+TBS,Tiger Brands,308.48,45.1,Consumer Defensive,Domestic,14.489431,5.1,0.21,136.2,29.0,78.0,77.0,58.0,64.0
+KST,PSG Financial Services,31.53,39.02,Financial Services,Domestic,23.183825,5.2,0.21,34.8,13.0,80.0,77.0,53.0,73.0
+BOX,Boxer Retail,84.23,38.04,Consumer Cyclical,Domestic,23.793787,6.3,0.3,54.3,10.0,81.0,81.0,53.0,14.0
+VKE,Vukile Property Fund,24.59,44.04,Real Estate,Mixed,4.657197,1.0,-0.24,203.6,98.0,69.0,65.0,80.0,33.0
+DRD,DRDGOLD,39.74,34.52,Basic Materials,Rand Hedge,8.12679,-3.2,-0.08,50.0,65.0,57.0,70.0,63.0,91.0
+FFB,Fortress Real Estate,24.94,32.59,Real Estate,Mixed,17.199999,-0.5,-0.34,44.3,21.0,62.0,61.0,45.0,59.0
+WHL,Woolworths Holdings,34.64,30.99,Consumer Defensive,Mixed,13.323077,-34.0,-2.83,125.4,34.0,4.0,3.0,16.0,11.0
+SRE,Sirius Real Estate,21.42,33.91,Real Estate,Rand Hedge,9.825687,-0.1,-0.3,20.7,52.0,64.0,62.0,59.0,59.0
+ARI,African Rainbow Minerals,139.9,26.97,Basic Materials,Rand Hedge,6.7879667,-29.0,-1.57,52.9,80.0,6.0,17.0,38.0,86.0
+PMR,Premier Group,209.25,34.46,Consumer Defensive,Domestic,16.43755,15.2,0.88,62.2,23.0,87.0,86.0,61.0,54.0
+ADH,ADvTECH,58.64,31.89,Consumer Defensive,Domestic,23.550201,34.5,2.32,31.2,11.0,99.0,100.0,64.0,57.0
+AVI,AVI Limited,84.0,28.17,Consumer Defensive,Domestic,11.052631,-14.2,-1.54,71.2,47.0,28.0,18.0,34.0,57.0
+TKG,Telkom,72.38,35.76,Communication Services,Domestic,9.715436,18.7,0.97,80.1,53.0,90.0,88.0,75.0,47.0
+HYP,Hyprop Investments,55.17,23.11,Real Estate,Domestic,6.1299996,-5.7,-1.09,42.7,85.0,50.0,32.0,60.0,69.0
+RES,Resilient REIT,73.7,24.59,Real Estate,Domestic,5.0307164,-11.8,-1.99,33.9,94.0,35.0,7.0,53.0,41.0
+DCP,Dis-Chem,24.0,20.55,Healthcare,Domestic,23.076923,-28.5,-2.26,27.0,14.0,8.0,6.0,10.0,14.0
+BYI,Bytes Technology,101.47,23.36,Technology,Rand Hedge,21.139584,30.1,1.59,20.4,17.0,97.0,96.0,65.0,79.0
+NTC,Netcare,18.48,21.08,Healthcare,Domestic,11.622641,7.2,0.4,85.0,43.0,82.0,83.0,67.0,21.0
+DTC,Datatec,67.86,22.91,Technology,Rand Hedge,10.344512,-17.3,-0.28,85.2,49.0,20.0,63.0,40.0,8.0
+GND,Grindrod,27.66,18.47,Industrials,Mixed,15.366667,5.1,0.22,33.0,25.0,78.0,79.0,57.0,61.0
+OMN,Omnia,122.98,19.47,Industrials,Mixed,12.837161,10.4,0.55,49.0,38.0,85.0,84.0,66.0,55.0
+OPA,Optasia,14.25,17.6,Financial Services,Rand Hedge,19.0,-7.8,-0.42,24.6,19.0,46.0,57.0,37.0,43.0
+MTH,Motus,106.22,17.36,Consumer Cyclical,Mixed,6.111623,-3.9,-0.53,29.5,86.0,54.0,50.0,66.0,14.0
+LTE,Lighthouse Properties,8.64,18.2,Real Estate,Rand Hedge,8.64,15.5,1.25,11.3,61.0,89.0,92.0,78.0,60.0
+LHC,Life Healthcare,12.51,17.83,Healthcare,Domestic,12.896907,19.1,1.31,43.1,37.0,91.0,93.0,70.0,38.0
+EQU,Equites Property Fund,17.18,15.02,Real Estate,Domestic,7.809091,-0.1,-0.43,13.9,70.0,64.0,55.0,65.0,70.0
+TFG,The Foschini Group,45.35,14.3,Consumer Cyclical,Mixed,11.088018,-29.1,-1.92,60.9,46.0,6.0,8.0,22.0,14.0
+TRU,Truworths International,43.73,15.76,Consumer Cyclical,Mixed,6.0820584,-21.6,-1.87,64.2,87.0,13.0,9.0,42.0,42.0
+FTB,Fairvest,7.22,16.56,Real Estate,Domestic,3.5048544,-2.5,-0.58,77.6,100.0,60.0,47.0,73.0,77.0
+CML,Coronation Fund Managers,36.03,12.6,Financial Services,Domestic,8.263761,-12.6,-1.47,22.4,64.0,31.0,19.0,42.0,81.0
+TGA,Thungela Resources,131.75,16.75,Energy,Rand Hedge,,4.7,0.28,75.8,,77.0,80.0,78.0,49.0
+PIK,Pick n Pay Stores,26.95,19.79,Consumer Cyclical,Domestic,,33.3,1.71,39.7,,98.0,98.0,98.0,8.0
+MSP,MAS,18.95,12.72,Real Estate,Rand Hedge,21.78161,-8.8,-1.04,13.4,16.0,45.0,34.0,31.0,71.0
+SDO,Stadio,15.85,13.37,Consumer Defensive,Domestic,38.65854,39.0,1.45,7.7,3.0,100.0,94.0,60.0,73.0
+JSE,JSE Ltd,145.29,12.07,Financial Services,Domestic,10.267844,-9.8,-1.66,13.9,50.0,42.0,15.0,40.0,85.0
+ATT,Attacq,17.64,12.34,Real Estate,Domestic,8.732673,-0.5,-0.43,13.8,59.0,62.0,55.0,59.0,69.0
+HCI,Hosken Consolidated,151.0,12.27,Industrials,Domestic,4.7158027,-13.2,-1.26,6.1,97.0,29.0,26.0,56.0,57.0
+WBC,We Buy Cars,26.07,10.91,Consumer Cyclical,Domestic,14.324175,-25.3,-1.81,33.2,30.0,10.0,12.0,18.0,30.0
+PPC,PPC,7.95,11.61,Basic Materials,Domestic,13.947369,-3.2,-0.36,9.1,31.0,57.0,60.0,47.0,63.0
+AFE,AECI,95.39,10.07,Basic Materials,Domestic,26.497223,-22.1,-1.99,16.2,6.0,12.0,7.0,9.0,34.0
+SUI,Sun International,47.05,11.28,Consumer Cyclical,Domestic,7.3977985,-14.9,-1.71,12.4,73.0,26.0,14.0,42.0,27.0
+AEL,Altron,26.93,10.54,Technology,Domestic,12.296803,-10.3,-0.73,13.2,41.0,41.0,42.0,41.0,48.0
+SAC,SA Corporate Real Estate,3.45,9.46,Real Estate,Domestic,11.896552,-2.8,-0.61,7.5,42.0,58.0,46.0,49.0,49.0
+RLO,Reunert,45.0,7.07,Industrials,Domestic,15.570933,-25.4,-2.32,49.6,24.0,9.0,5.0,14.0,46.0
+SPP,SPAR Group,64.28,12.38,Consumer Defensive,Mixed,32.301506,22.9,0.93,87.1,4.0,94.0,87.0,57.0,5.0
+DIB,Dipula Properties,7.48,8.89,Real Estate,Domestic,6.233333,7.6,0.37,8.0,83.0,83.0,82.0,83.0,70.0
+SSS,Stor-Age Property REIT,15.23,7.81,Real Estate,Mixed,6.0197625,-12.4,-1.85,8.6,88.0,33.0,11.0,51.0,75.0
+BTN,Burstone Group,9.16,7.2,Real Estate,Mixed,9.16,-5.5,-1.07,9.8,55.0,52.0,33.0,49.0,55.0
+ISO,ASP Isotopes,44.64,6.96,Basic Materials,Rand Hedge,,-59.4,-1.27,7.4,,1.0,25.0,9.0,30.0
+SAP,Sappi,7.38,4.48,Basic Materials,Rand Hedge,,-36.3,-0.88,32.9,,2.0,39.0,14.0,7.0
+RBX,Raubex,36.8,6.64,Industrials,Domestic,5.974026,-28.5,-2.49,22.2,89.0,8.0,4.0,40.0,44.0
+WBO,WBHO,138.24,7.37,Industrials,Domestic,6.1303773,-21.2,-1.86,33.4,84.0,14.0,10.0,41.0,55.0
+ARL,Astral Foods,188.84,7.29,Consumer Defensive,Domestic,4.2189455,-17.7,-1.65,30.3,99.0,19.0,16.0,50.0,63.0
+BLU,Blu Label,8.94,8.08,Communication Services,Domestic,,3.4,0.13,8.7,,76.0,75.0,76.0,2.0
+SEA,Spear REIT,12.96,6.54,Real Estate,Domestic,5.7092514,-2.5,-0.47,5.3,90.0,60.0,53.0,71.0,55.0
+SPG,Super Group,15.88,5.22,Industrials,Mixed,4.7261906,-15.3,-1.27,7.7,96.0,24.0,25.0,53.0,15.0
+FBR,Famous Brands,48.43,4.75,Consumer Defensive,Domestic,8.710432,-12.6,-1.18,9.4,60.0,31.0,28.0,42.0,24.0
