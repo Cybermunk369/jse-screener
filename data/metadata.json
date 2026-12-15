@@ -1,6 +1,6 @@
 {
-  "generated_utc": "2026-12-15 12:08:07",
-  "generated_sast": "2026-12-15 14:08:07",
+  "generated_utc": "2026-12-15 14:40:16",
+  "generated_sast": "2026-12-15 16:40:16",
   "tickers_requested": 131,
   "tickers_loaded": 108,
   "scores_as_of": "2026-12-15",
@@ -26,7 +26,7 @@
     },
     {
       "ticker": "SSU.JO",
-      "reason": "illiquid (ADV R4.7m)"
+      "reason": "illiquid (ADV R4.8m)"
     },
     {
       "ticker": "ITE.JO",
