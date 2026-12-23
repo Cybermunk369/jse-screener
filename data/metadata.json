@@ -1,13 +1,17 @@
 {
-  "generated_utc": "2026-12-22 23:49:32",
-  "generated_sast": "2026-12-23 01:49:32",
+  "generated_utc": "2026-12-23 20:49:37",
+  "generated_sast": "2026-12-23 22:49:37",
   "tickers_requested": 131,
-  "tickers_loaded": 111,
-  "scores_as_of": "2026-12-21",
+  "tickers_loaded": 110,
+  "scores_as_of": "2026-12-23",
   "track_snapshot_written": null,
   "min_adv_rand": 5000000,
   "failures": [],
   "excluded": [
+    {
+      "ticker": "SHC.JO",
+      "reason": "illiquid (ADV R3.7m)"
+    },
     {
       "ticker": "CNP.JO",
       "reason": "illiquid (ADV R0.9m)"
@@ -18,7 +22,7 @@
     },
     {
       "ticker": "KRO.JO",
-      "reason": "illiquid (ADV R2.1m)"
+      "reason": "illiquid (ADV R2.2m)"
     },
     {
       "ticker": "APH.JO",
@@ -30,15 +34,15 @@
     },
     {
       "ticker": "AFH.JO",
-      "reason": "illiquid (ADV R0.9m)"
+      "reason": "illiquid (ADV R0.8m)"
     },
     {
       "ticker": "CCD.JO",
-      "reason": "illiquid (ADV R0.5m)"
+      "reason": "illiquid (ADV R0.4m)"
     },
     {
       "ticker": "BAT.JO",
-      "reason": "illiquid (ADV R2.2m)"
+      "reason": "illiquid (ADV R2.6m)"
     },
     {
       "ticker": "THA.JO",
@@ -46,7 +50,7 @@
     },
     {
       "ticker": "TSG.JO",
-      "reason": "illiquid (ADV R2.0m)"
+      "reason": "illiquid (ADV R1.9m)"
     },
     {
       "ticker": "ACS.JO",
@@ -54,7 +58,7 @@
     },
     {
       "ticker": "CAA.JO",
-      "reason": "illiquid (ADV R1.0m)"
+      "reason": "illiquid (ADV R0.9m)"
     },
     {
       "ticker": "MKR.JO",
@@ -62,7 +66,7 @@
     },
     {
       "ticker": "EMI.JO",
-      "reason": "illiquid (ADV R1.8m)"
+      "reason": "illiquid (ADV R1.7m)"
     },
     {
       "ticker": "PWR.JO",
@@ -82,7 +86,7 @@
     },
     {
       "ticker": "SBP.JO",
-      "reason": "illiquid (ADV R1.4m)"
+      "reason": "illiquid (ADV R0.8m)"
     },
     {
       "ticker": "WVR.JO",
