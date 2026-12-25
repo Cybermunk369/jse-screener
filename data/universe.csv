@@ -1,132 +1,129 @@
 ticker,name,fx_exposure,market_cap_rbn
-BHG.JO,BHP Group,Rand Hedge,3510.8
-ANH.JO,AB InBev,Rand Hedge,2487.4
-CFR.JO,Richemont,Rand Hedge,1983.9
-BTI.JO,British American Tobacco,Rand Hedge,1947.5
-GLN.JO,Glencore,Rand Hedge,1407.8
-PRX.JO,Prosus,Rand Hedge,1399.6
-AGL.JO,Anglo American,Rand Hedge,934.6
-ANG.JO,AngloGold Ashanti,Rand Hedge,808.4
-GFI.JO,Gold Fields,Rand Hedge,585.8
-NPN.JO,Naspers,Rand Hedge,530.7
-CPI.JO,Capitec,Domestic,518.7
-FSR.JO,FirstRand,Domestic,511.3
-SBK.JO,Standard Bank,Mixed,488.0
-MTN.JO,MTN Group,Mixed,356.3
-VAL.JO,Valterra Platinum,Rand Hedge,347.7
-VOD.JO,Vodacom,Mixed,291.7
-S32.JO,South32,Rand Hedge,250.7
-HAR.JO,Harmony Gold,Rand Hedge,191.4
-IMP.JO,Impala Platinum,Rand Hedge,180.9
-ABG.JO,Absa Group,Domestic,180.8
-DSY.JO,Discovery,Domestic,175.6
-SHP.JO,Shoprite,Domestic,172.5
-SLM.JO,Sanlam,Domestic,167.6
-SOL.JO,Sasol,Mixed,148.1
-BID.JO,Bid Corporation,Rand Hedge,146.3
-NED.JO,Nedbank,Domestic,132.5
-OUT.JO,OUTsurance Group,Mixed,129.5
-SSW.JO,Sibanye-Stillwater,Rand Hedge,122.2
-REM.JO,Remgro,Mixed,114.0
-NPH.JO,Northam Platinum,Rand Hedge,104.9
-NRP.JO,NEPI Rockcastle,Rand Hedge,101.7
-INP.JO,Investec,Mixed,83.3
-RNI.JO,Reinet Investments,Rand Hedge,83.0
-MNP.JO,Mondi,Rand Hedge,78.5
-BVT.JO,Bidvest Group,Domestic,75.8
-KIO.JO,Kumba Iron Ore,Rand Hedge,71.7
-APN.JO,Aspen Pharmacare,Mixed,68.0
-PPH.JO,Pepkor,Domestic,65.7
-PAN.JO,Pan African Resources,Rand Hedge,56.4
-OMU.JO,Old Mutual,Domestic,55.4
-SHC.JO,Shaftesbury Capital,Rand Hedge,55.2
-GRT.JO,Growthpoint Properties,Domestic,54.3
-QLT.JO,Quilter,Rand Hedge,52.2
-CNP.JO,Canal+,Rand Hedge,50.5
-PHP.JO,Primary Health Properties,Rand Hedge,50.2
-MTM.JO,Momentum Group,Domestic,49.6
-CLS.JO,Clicks Group,Domestic,49.3
-SNT.JO,Santam,Domestic,44.1
-HMN.JO,Hammerson,Rand Hedge,43.4
-RDF.JO,Redefine Properties,Domestic,42.3
-MRP.JO,Mr Price Group,Domestic,41.9
-EXX.JO,Exxaro Resources,Rand Hedge,41.3
-NY1.JO,Ninety One,Mixed,39.7
-TBS.JO,Tiger Brands,Domestic,39.4
-KST.JO,PSG Financial Services,Domestic,39.4
-BOX.JO,Boxer Retail,Domestic,37.5
-VKE.JO,Vukile Property Fund,Mixed,36.2
-DRD.JO,DRDGOLD,Rand Hedge,35.7
-FFB.JO,Fortress Real Estate,Mixed,32.6
-WHL.JO,Woolworths Holdings,Mixed,32.6
-KRO.JO,Karooooo,Mixed,32.1
-SRE.JO,Sirius Real Estate,Rand Hedge,30.8
-ARI.JO,African Rainbow Minerals,Rand Hedge,30.6
-PMR.JO,Premier Group,Domestic,30.1
-ADH.JO,ADvTECH,Domestic,28.2
-AVI.JO,AVI Limited,Domestic,28.2
-TKG.JO,Telkom,Domestic,25.9
-HYP.JO,Hyprop Investments,Domestic,25.9
-RES.JO,Resilient REIT,Domestic,25.7
-DCP.JO,Dis-Chem,Domestic,22.7
-BYI.JO,Bytes Technology,Rand Hedge,21.9
-APH.JO,Alphamin Resources,Rand Hedge,21.3
-NTC.JO,Netcare,Domestic,20.3
-DTC.JO,Datatec,Rand Hedge,19.5
-GND.JO,Grindrod,Mixed,19.2
-OMN.JO,Omnia,Mixed,19.1
-OPA.JO,Optasia,Rand Hedge,18.6
-MTH.JO,Motus,Mixed,18.1
-LTE.JO,Lighthouse Properties,Rand Hedge,17.3
-LHC.JO,Life Healthcare,Domestic,16.8
+BHG.JO,BHP Group,Rand Hedge,3436.2
+ANH.JO,AB InBev,Rand Hedge,2644.5
+BTI.JO,British American Tobacco,Rand Hedge,2201.6
+CFR.JO,Richemont,Rand Hedge,2029.3
+PRX.JO,Prosus,Rand Hedge,1370.7
+GLN.JO,Glencore,Rand Hedge,1297.8
+AGL.JO,Anglo American,Rand Hedge,779.1
+ANG.JO,AngloGold Ashanti,Rand Hedge,698.1
+GFI.JO,Gold Fields,Rand Hedge,585.2
+NPN.JO,Naspers,Rand Hedge,535.5
+CPI.JO,Capitec,Domestic,534.2
+FSR.JO,FirstRand,Domestic,497.4
+SBK.JO,Standard Bank,Mixed,471.2
+MTN.JO,MTN Group,Mixed,414.3
+CHB.JO,Coca-Cola HBC,Unclassified,401.7
+VOD.JO,Vodacom,Mixed,382.6
+VAL.JO,Valterra Platinum,Rand Hedge,312.8
+S32.JO,South32,Rand Hedge,243.2
+DSY.JO,Discovery,Domestic,203.0
+SHP.JO,Shoprite,Domestic,195.1
+ABG.JO,Absa Group,Domestic,188.0
+SLM.JO,Sanlam,Domestic,173.7
+IMP.JO,Impala Platinum,Rand Hedge,170.7
+BID.JO,Bid Corporation,Rand Hedge,166.2
+HAR.JO,Harmony Gold,Rand Hedge,165.8
+OUT.JO,OUTsurance Group,Mixed,161.9
+NED.JO,Nedbank,Domestic,131.4
+SOL.JO,Sasol,Mixed,124.4
+REM.JO,Remgro,Mixed,117.2
+SSW.JO,Sibanye-Stillwater,Rand Hedge,112.0
+NRP.JO,NEPI Rockcastle,Rand Hedge,105.5
+NPH.JO,Northam Platinum,Rand Hedge,102.5
+BVT.JO,Bidvest Group,Domestic,87.4
+RNI.JO,Reinet Investments,Rand Hedge,82.4
+APN.JO,Aspen Pharmacare,Mixed,80.9
+INP.JO,Investec,Mixed,80.8
+MNP.JO,Mondi,Rand Hedge,72.9
+PPH.JO,Pepkor,Domestic,70.0
+KIO.JO,Kumba Iron Ore,Rand Hedge,66.3
+SHC.JO,Shaftesbury Capital,Rand Hedge,64.3
+OMU.JO,Old Mutual,Domestic,64.1
+QLT.JO,Quilter,Rand Hedge,59.2
+GRT.JO,Growthpoint Properties,Domestic,55.1
+SNT.JO,Santam,Domestic,54.8
+CNP.JO,Canal+,Rand Hedge,54.1
+PHP.JO,Primary Health Properties,Rand Hedge,52.3
+CLS.JO,Clicks Group,Domestic,50.5
+MTM.JO,Momentum Group,Domestic,49.2
+PAN.JO,Pan African Resources,Rand Hedge,48.3
+HMN.JO,Hammerson,Rand Hedge,46.9
+EXX.JO,Exxaro Resources,Rand Hedge,46.2
+TBS.JO,Tiger Brands,Domestic,46.1
+VKE.JO,Vukile Property Fund,Mixed,44.6
+MRP.JO,Mr Price Group,Domestic,42.0
+RDF.JO,Redefine Properties,Domestic,41.7
+BOX.JO,Boxer Retail,Domestic,39.7
+KST.JO,PSG Financial Services,Domestic,39.6
+TKG.JO,Telkom,Domestic,37.4
+DRD.JO,DRDGOLD,Rand Hedge,35.8
+SRE.JO,Sirius Real Estate,Rand Hedge,35.1
+PMR.JO,Premier Group,Domestic,34.8
+KRO.JO,Karooooo,Mixed,34.3
+FFB.JO,Fortress Real Estate,Mixed,33.4
+ADH.JO,ADvTECH,Domestic,32.7
+NY1.JO,Ninety One,Mixed,32.5
+WHL.JO,Woolworths Holdings,Mixed,31.8
+ARI.JO,African Rainbow Minerals,Rand Hedge,30.3
+AVI.JO,AVI Limited,Domestic,29.3
+RES.JO,Resilient REIT,Domestic,25.5
+DTC.JO,Datatec,Rand Hedge,24.8
+BYI.JO,Bytes Technology,Rand Hedge,24.4
+HYP.JO,Hyprop Investments,Domestic,23.6
+NTC.JO,Netcare,Domestic,22.3
+GND.JO,Grindrod,Mixed,20.8
+DCP.JO,Dis-Chem,Domestic,20.5
+PIK.JO,Pick n Pay Stores,Domestic,19.9
+OMN.JO,Omnia,Mixed,19.6
+LHC.JO,Life Healthcare,Domestic,18.7
+TGA.JO,Thungela Resources,Rand Hedge,18.6
+LTE.JO,Lighthouse Properties,Rand Hedge,18.4
+OPA.JO,Optasia,Rand Hedge,18.1
+MTH.JO,Motus,Mixed,18.0
+APH.JO,Alphamin Resources,Rand Hedge,16.9
+FTB.JO,Fairvest,Domestic,16.4
+TRU.JO,Truworths International,Mixed,16.3
 EQU.JO,Equites Property Fund,Domestic,15.6
-TFG.JO,The Foschini Group,Mixed,15.2
-TRU.JO,Truworths International,Mixed,15.2
-FTB.JO,Fairvest,Domestic,15.0
-CML.JO,Coronation Fund Managers,Domestic,14.9
-TGA.JO,Thungela Resources,Rand Hedge,14.6
-PIK.JO,Pick n Pay Stores,Domestic,14.0
-MSP.JO,MAS,Rand Hedge,13.9
-SDO.JO,Stadio,Domestic,13.7
-SSU.JO,Southern Sun,Domestic,13.0
-JSE.JO,JSE Ltd,Domestic,12.8
-ATT.JO,Attacq,Domestic,12.6
-HCI.JO,Hosken Consolidated,Domestic,12.2
-WBC.JO,We Buy Cars,Domestic,11.9
-PPC.JO,PPC,Domestic,11.6
-AFE.JO,AECI,Domestic,10.7
-SUI.JO,Sun International,Domestic,10.7
-AEL.JO,Altron,Domestic,10.7
-ITE.JO,Italtile,Domestic,9.7
-SAC.JO,SA Corporate Real Estate,Domestic,9.6
-AFH.JO,Alexander Forbes,Domestic,9.4
-RLO.JO,Reunert,Domestic,9.0
-SPP.JO,SPAR Group,Mixed,8.7
-CCD.JO,Cell C,Domestic,8.3
-OCE.JO,Oceana Group,Mixed,8.3
-DIB.JO,Dipula Properties,Domestic,8.2
-SSS.JO,Stor-Age Property REIT,Mixed,8.1
-BAT.JO,Brait,Mixed,8.0
-THA.JO,Tharisa,Rand Hedge,7.9
-BTN.JO,Burstone Group,Mixed,7.7
-ISO.JO,ASP Isotopes,Rand Hedge,7.5
-SAP.JO,Sappi,Rand Hedge,7.5
-RBX.JO,Raubex,Domestic,7.5
-WBO.JO,WBHO,Domestic,7.4
-ARL.JO,Astral Foods,Domestic,7.2
-TSG.JO,Tsogo Sun,Domestic,7.1
-KAP.JO,KAP Limited,Domestic,7.1
-ACS.JO,Acsion,Domestic,7.1
-BLU.JO,Blu Label,Domestic,6.8
-CAA.JO,CA Sales,Domestic,6.8
-MKR.JO,Montauk Renewables,Rand Hedge,6.7
-EMI.JO,Emira Property Fund,Domestic,6.6
-SEA.JO,Spear REIT,Domestic,6.5
-PWR.JO,PowerFleet,Rand Hedge,6.4
-RCL.JO,RCL Foods,Domestic,6.2
-SPG.JO,Super Group,Mixed,6.1
-LSK.JO,Lesaka Technologies,Domestic,6.1
-RBO.JO,Rainbow Chicken,Domestic,5.6
-SBP.JO,Sabvest Capital,Mixed,5.6
-WVR.JO,Weaver Fintech,Domestic,5.2
-FBR.JO,Famous Brands,Domestic,5.1
+TFG.JO,The Foschini Group,Mixed,14.8
+SSU.JO,Southern Sun,Domestic,14.6
+SDO.JO,Stadio,Domestic,14.2
+CML.JO,Coronation Fund Managers,Domestic,13.1
+MSP.JO,MAS,Rand Hedge,12.8
+ATT.JO,Attacq,Domestic,12.7
+JSE.JO,JSE Ltd,Domestic,12.6
+HCI.JO,Hosken Consolidated,Domestic,12.3
+PPC.JO,PPC,Domestic,12.0
+SPP.JO,SPAR Group,Mixed,11.9
+WBC.JO,We Buy Cars,Domestic,11.2
+AEL.JO,Altron,Domestic,11.2
+SUI.JO,Sun International,Domestic,11.0
+AFH.JO,Alexander Forbes,Domestic,10.6
+AFE.JO,AECI,Domestic,10.6
+SAC.JO,SA Corporate Real Estate,Domestic,10.1
+BAT.JO,Brait,Mixed,9.3
+DIB.JO,Dipula Properties,Domestic,9.0
+ITE.JO,Italtile,Domestic,8.7
+CCD.JO,Cell C,Domestic,8.6
+BLU.JO,Blu Label,Domestic,8.5
+EXP.JO,Exemplar REITail,Unclassified,8.4
+SSS.JO,Stor-Age Property REIT,Mixed,8.3
+OCE.JO,Oceana Group,Mixed,8.1
+ISO.JO,ASP Isotopes,Rand Hedge,7.8
+WBO.JO,WBHO,Domestic,7.8
+BTN.JO,Burstone Group,Mixed,7.4
+RLO.JO,Reunert,Domestic,7.4
+ARL.JO,Astral Foods,Domestic,7.3
+EMI.JO,Emira Property Fund,Domestic,7.1
+RBX.JO,Raubex,Domestic,6.8
+SEA.JO,Spear REIT,Domestic,6.8
+TSG.JO,Tsogo Sun,Domestic,6.6
+KAP.JO,KAP Limited,Domestic,6.5
+LSK.JO,Lesaka Technologies,Domestic,6.4
+SBP.JO,Sabvest Capital,Mixed,6.4
+CAA.JO,CA Sales,Domestic,6.3
+THA.JO,Tharisa,Rand Hedge,6.3
+RCL.JO,RCL Foods,Domestic,6.3
+SPG.JO,Super Group,Mixed,5.3
+ACS.JO,Acsion,Domestic,5.1
+AFT.JO,Afrimat,Domestic,5.1

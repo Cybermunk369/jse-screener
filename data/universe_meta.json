@@ -1,31 +1,37 @@
 {
-  "generated_utc": "2026-09-25 19:57:32",
-  "generated_sast": "2026-09-25 21:57:32",
+  "generated_utc": "2026-12-25 21:14:07",
+  "generated_sast": "2026-12-25 23:14:07",
   "rule": {
     "exchange": "JNB",
     "min_market_cap_rand": 5000000000,
     "instruments": "ordinary shares (ETFs, prefs, notes excluded)",
     "source": "Yahoo Finance screener via yfinance"
   },
-  "count": 131,
-  "added": [],
-  "removed": [],
-  "unclassified": [],
+  "count": 128,
+  "added": [
+    "AFT.JO",
+    "CHB.JO",
+    "EXP.JO"
+  ],
+  "removed": [
+    "FBR.JO",
+    "MKR.JO",
+    "PWR.JO",
+    "RBO.JO",
+    "SAP.JO",
+    "WVR.JO"
+  ],
+  "unclassified": [
+    "CHB.JO",
+    "EXP.JO"
+  ],
   "dropped": [
     {
-      "ticker": "SOLBE1.JO",
-      "reason": "market cap R86.3bn vs price x shares R0.5bn - unreliable"
-    },
-    {
       "ticker": "FTA.JO",
-      "reason": "market cap R41.7bn vs price x shares R1.2bn - unreliable"
+      "reason": "market cap R41.1bn vs price x shares R1.2bn - unreliable"
     },
     {
-      "ticker": "CATP.JO",
-      "reason": "market cap R32.0bn vs price x shares R0.0bn - unreliable"
-    },
-    {
-      "ticker": "CPIP.JO",
+      "ticker": "INPP.JO",
       "reason": "not an ordinary share"
     },
     {
@@ -37,15 +43,15 @@
       "reason": "not an ordinary share"
     },
     {
+      "ticker": "INPPR.JO",
+      "reason": "not an ordinary share"
+    },
+    {
       "ticker": "INPR.JO",
       "reason": "not an ordinary share"
     },
     {
       "ticker": "NTCP.JO",
-      "reason": "not an ordinary share"
-    },
-    {
-      "ticker": "AFEP.JO",
       "reason": "not an ordinary share"
     },
     {
@@ -73,7 +79,15 @@
       "reason": "no market cap"
     },
     {
+      "ticker": "91GEQ.JO",
+      "reason": "no market cap"
+    },
+    {
       "ticker": "91GINC.JO",
+      "reason": "no market cap"
+    },
+    {
+      "ticker": "91SAEQ.JO",
       "reason": "no market cap"
     },
     {
@@ -93,6 +107,18 @@
       "reason": "no market cap"
     },
     {
+      "ticker": "AFXBAL.JO",
+      "reason": "not an ordinary share"
+    },
+    {
+      "ticker": "AFXFLX.JO",
+      "reason": "not an ordinary share"
+    },
+    {
+      "ticker": "AFXGLP.JO",
+      "reason": "not an ordinary share"
+    },
+    {
       "ticker": "AGOGB.JO",
       "reason": "no market cap"
     },
@@ -101,7 +127,15 @@
       "reason": "no market cap"
     },
     {
+      "ticker": "AMC004.JO",
+      "reason": "no market cap"
+    },
+    {
       "ticker": "AMC009.JO",
+      "reason": "no market cap"
+    },
+    {
+      "ticker": "AMC012.JO",
       "reason": "no market cap"
     },
     {
@@ -129,6 +163,10 @@
       "reason": "not an ordinary share"
     },
     {
+      "ticker": "AWWHC.JO",
+      "reason": "no market cap"
+    },
+    {
       "ticker": "BBETNC.JO",
       "reason": "not an ordinary share"
     },
@@ -145,15 +183,15 @@
       "reason": "not an ordinary share"
     },
     {
+      "ticker": "BEST.JO",
+      "reason": "not an ordinary share"
+    },
+    {
       "ticker": "BGFMAI.JO",
       "reason": "not an ordinary share"
     },
     {
       "ticker": "BKETNC.JO",
-      "reason": "not an ordinary share"
-    },
-    {
-      "ticker": "BKETNQ.JO",
       "reason": "not an ordinary share"
     },
     {
@@ -393,6 +431,10 @@
       "reason": "not an ordinary share"
     },
     {
+      "ticker": "MITONC.JO",
+      "reason": "not an ordinary share"
+    },
+    {
       "ticker": "NEWGBP.JO",
       "reason": "not an ordinary share"
     },
@@ -489,10 +531,6 @@
       "reason": "no market cap"
     },
     {
-      "ticker": "RWDVF.JO",
-      "reason": "not an ordinary share"
-    },
-    {
       "ticker": "RWGPR.JO",
       "reason": "not an ordinary share"
     },
@@ -501,8 +539,12 @@
       "reason": "not an ordinary share"
     },
     {
-      "ticker": "SQRL.JO",
+      "ticker": "SAALG.JO",
       "reason": "no market cap"
+    },
+    {
+      "ticker": "SQRL.JO",
+      "reason": "not an ordinary share"
     },
     {
       "ticker": "SRI.JO",
@@ -641,10 +683,6 @@
       "reason": "not an ordinary share"
     },
     {
-      "ticker": "STXTRA.JO",
-      "reason": "not an ordinary share"
-    },
-    {
       "ticker": "STXVEQ.JO",
       "reason": "not an ordinary share"
     },
@@ -717,7 +755,19 @@
       "reason": "not an ordinary share"
     },
     {
+      "ticker": "TBIMAI.JO",
+      "reason": "not an ordinary share"
+    },
+    {
       "ticker": "VUNGLE.JO",
+      "reason": "no market cap"
+    },
+    {
+      "ticker": "WDETNC.JO",
+      "reason": "not an ordinary share"
+    },
+    {
+      "ticker": "WGINC.JO",
       "reason": "no market cap"
     },
     {
@@ -753,27 +803,11 @@
       "reason": "no market cap"
     },
     {
-      "ticker": "AMC004.JO",
-      "reason": "no market cap"
-    },
-    {
       "ticker": "AMC005.JO",
       "reason": "no market cap"
     },
     {
       "ticker": "AMC006.JO",
-      "reason": "no market cap"
-    },
-    {
-      "ticker": "AMC007.JO",
-      "reason": "no market cap"
-    },
-    {
-      "ticker": "AMC012.JO",
-      "reason": "no market cap"
-    },
-    {
-      "ticker": "AMC018.JO",
       "reason": "no market cap"
     },
     {
@@ -789,12 +823,20 @@
       "reason": "not an ordinary share"
     },
     {
+      "ticker": "ANCOMP.JO",
+      "reason": "no market cap"
+    },
+    {
       "ticker": "APETNC.JO",
       "reason": "not an ordinary share"
     },
     {
       "ticker": "APETNQ.JO",
       "reason": "not an ordinary share"
+    },
+    {
+      "ticker": "ASIAGR.JO",
+      "reason": "no market cap"
     },
     {
       "ticker": "AVETNC.JO",
@@ -821,15 +863,15 @@
       "reason": "not an ordinary share"
     },
     {
+      "ticker": "BIOTEC.JO",
+      "reason": "no market cap"
+    },
+    {
       "ticker": "BRNDZ.JO",
       "reason": "no market cap"
     },
     {
       "ticker": "CCMGCZ.JO",
-      "reason": "no market cap"
-    },
-    {
-      "ticker": "CLPASI.JO",
       "reason": "no market cap"
     },
     {
@@ -850,6 +892,10 @@
     },
     {
       "ticker": "DNKGLO.JO",
+      "reason": "no market cap"
+    },
+    {
+      "ticker": "DNKOPP.JO",
       "reason": "no market cap"
     },
     {
@@ -905,6 +951,10 @@
       "reason": "no market cap"
     },
     {
+      "ticker": "JAETNC.JO",
+      "reason": "not an ordinary share"
+    },
+    {
       "ticker": "MCETNC.JO",
       "reason": "not an ordinary share"
     },
@@ -914,10 +964,6 @@
     },
     {
       "ticker": "MERGE.JO",
-      "reason": "no market cap"
-    },
-    {
-      "ticker": "MRPWMB.JO",
       "reason": "no market cap"
     },
     {
@@ -977,6 +1023,14 @@
       "reason": "not an ordinary share"
     },
     {
+      "ticker": "SAAGG.JO",
+      "reason": "no market cap"
+    },
+    {
+      "ticker": "SAQUAL.JO",
+      "reason": "no market cap"
+    },
+    {
       "ticker": "SBCOP.JO",
       "reason": "not an ordinary share"
     },
@@ -989,8 +1043,8 @@
       "reason": "no market cap"
     },
     {
-      "ticker": "SRETNC.JO",
-      "reason": "not an ordinary share"
+      "ticker": "TITANS.JO",
+      "reason": "no market cap"
     },
     {
       "ticker": "TSETNC.JO",
@@ -1009,15 +1063,7 @@
       "reason": "no market cap"
     },
     {
-      "ticker": "UBNDDU.JO",
-      "reason": "no market cap"
-    },
-    {
-      "ticker": "UBROBO.JO",
-      "reason": "no market cap"
-    },
-    {
-      "ticker": "UBSSNP.JO",
+      "ticker": "UBRAND.JO",
       "reason": "no market cap"
     },
     {
@@ -1029,11 +1075,11 @@
       "reason": "not an ordinary share"
     },
     {
-      "ticker": "UEFPCL.JO",
+      "ticker": "UMMIEB.JO",
       "reason": "no market cap"
     },
     {
-      "ticker": "UMMIEA.JO",
+      "ticker": "UMMIES.JO",
       "reason": "no market cap"
     },
     {
@@ -1053,11 +1099,11 @@
       "reason": "no market cap"
     },
     {
-      "ticker": "USPACE.JO",
-      "reason": "no market cap"
+      "ticker": "USQCPA.JO",
+      "reason": "not an ordinary share"
     },
     {
-      "ticker": "UWORLD.JO",
+      "ticker": "UUQUAD.JO",
       "reason": "no market cap"
     },
     {
